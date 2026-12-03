@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "geoboom": {
+      "type": "http",
+      "url": "https://api.geoboom.io/mcp"
+    }
+  }
+}
