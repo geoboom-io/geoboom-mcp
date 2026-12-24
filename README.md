@@ -119,7 +119,7 @@ For Claude Code, copy a skill folder into `~/.claude/skills/`, or install the [p
 
 ## Pricing
 
-The MCP server is included in every GEOboom plan, from $150 a month. Fees that sites charge for placements are separate.
+The MCP server is included in every GEOboom plan, the free one too. The free plan covers one project; outreach needs the subscription, from $150 a month. Fees that sites charge for placements are separate.
 
 ## Learn more
 
